@@ -35,7 +35,7 @@ When adding tests, put them in `tests/` as Bun `.mjs` files. Mock `globalThis.fe
 - `agent/extensions/` — one TypeScript module per extension, auto-discovered. `agent/extensions/README.md` is the source of truth for which extension provides what and which environment variables it reads; consult it instead of enumerating from memory.
 - `agent/prompts/` — `/<name>` prompt templates: `commit`, `pr`, `review`, `tdd`.
 - `agent/skills/` — symlinks into `~/.agents/skills/`; edit the target, not the link.
-- `.oxlintrc.json` — registers the vendored anti-slop Oxlint plugin and enables its rules at `error`. The plugin lives in `tools/oxlint/anti-slop/` (fresh copies come from the `install-anti-slop` skill); its `UPSTREAM.md` records provenance and the ignore rationale. Both are excluded from `tsc`, as are the symlinked `agent/extensions/subagent/**` examples and the `agent/extensions/herdr-agent-state.ts` file herdr generates.
+- `.oxlintrc.json` — registers the vendored anti-slop Oxlint plugin and enables its rules at `error`. The plugin lives in `tooling/oxlint/anti-slop/` (fresh copies come from the `install-anti-slop` skill); its `UPSTREAM.md` records provenance and the ignore rationale. Both are excluded from `tsc`, as are the symlinked `agent/extensions/subagent/**` examples and the `agent/extensions/herdr-agent-state.ts` file herdr generates.
 
 Live-only, absent from source: `sessions/`, `mcp-cache.json`, `mcp-onboarding.json`, `*.bak` (excluded by `home/.chezmoiignore`), plus `mcp.json`, `mcp-auth.json`, `trust.json`, `crashes.json`, and logs. The MCP servers in `agent/mcp.json` (`executor`, `arcgis-docs`) expose their tools through codemode rather than as top-level tools.
 

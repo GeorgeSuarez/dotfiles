@@ -15,10 +15,10 @@
     "agent/npm/**",
     "agent/extensions/herdr-agent-state.ts",
     "agent/extensions/subagent/**",
-    "tools/oxlint/anti-slop/**"
+    "tooling/oxlint/anti-slop/**"
   ],
   "jsPlugins": [
-    { "name": "anti-slop", "specifier": "./tools/oxlint/anti-slop/index.ts" }
+    { "name": "anti-slop", "specifier": "./tooling/oxlint/anti-slop/index.ts" }
   ],
   "rules": {
     "oxc/no-accumulating-spread": "error",
